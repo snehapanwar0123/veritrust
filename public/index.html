@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VeriTrust</title>
+</head>
+<body>
+
+  <h2>VeriTrust Certificate System</h2>
+
+  <input type="file" id="fileInput" />
+
+  <br><br>
+
+  <button onclick="register()">Register Certificate</button>
+  <button onclick="verify()">Verify Certificate</button>
+
+  <p id="result"></p>
+
+  <script>
+    async function register() {
+      const file = document.getElementById("fileInput").files[0];
+
+      const formData = new FormData();
+      formData.append("file", file);
+
+      const res = await fetch("/register", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await res.json();
+      document.getElementById("result").innerText = data.message;
+    }
+
+    async function verify() {
+      const file = document.getElementById("fileInput").files[0];
+
+      const formData = new FormData();
+      formData.append("file", file);
+
+      const res = await fetch("/verify", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await res.json();
+
+      document.getElementById("result").innerText =
+        data.valid ? "✅ Valid Certificate" : "❌ Fake Certificate";
+    }
+  </script>
+
+</body>
+</html>
