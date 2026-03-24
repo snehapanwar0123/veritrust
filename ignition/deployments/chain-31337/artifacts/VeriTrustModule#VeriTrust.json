@@ -1,0 +1,78 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "VeriTrust",
+  "sourceName": "contracts/Counter.sol",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "certificateHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "CertificateAdded",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "_hash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "addCertificate",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "certificates",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "_hash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "verifyCertificate",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b506101b48061001c5f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c8063742f068814610043578063750f9f8714610079578063850c17681461008e575b5f5ffd5b610065610051366004610167565b5f6020819052908152604090205460ff1681565b604051901515815260200160405180910390f35b61008c610087366004610167565b6100b0565b005b61006561009c366004610167565b5f9081526020819052604090205460ff1690565b5f8181526020819052604090205460ff16156101125760405162461bcd60e51b815260206004820152601a60248201527f436572746966696361746520616c726561647920657869737473000000000000604482015260640160405180910390fd5b5f8181526020819052604090819020805460ff19166001179055517f17bb7cfdc69e5f19d4aa0509b6efed06df2c55008e56a1aa33322eb96855cf9a9061015c9083815260200190565b60405180910390a150565b5f60208284031215610177575f5ffd5b503591905056fea264697066735822122045b8a20b19314a2fd6b0ff3453d304b8daea3bdf59a3c1b28e40e340a84d954064736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b506004361061003f575f3560e01c8063742f068814610043578063750f9f8714610079578063850c17681461008e575b5f5ffd5b610065610051366004610167565b5f6020819052908152604090205460ff1681565b604051901515815260200160405180910390f35b61008c610087366004610167565b6100b0565b005b61006561009c366004610167565b5f9081526020819052604090205460ff1690565b5f8181526020819052604090205460ff16156101125760405162461bcd60e51b815260206004820152601a60248201527f436572746966696361746520616c726561647920657869737473000000000000604482015260640160405180910390fd5b5f8181526020819052604090819020805460ff19166001179055517f17bb7cfdc69e5f19d4aa0509b6efed06df2c55008e56a1aa33322eb96855cf9a9061015c9083815260200190565b60405180910390a150565b5f60208284031215610177575f5ffd5b503591905056fea264697066735822122045b8a20b19314a2fd6b0ff3453d304b8daea3bdf59a3c1b28e40e340a84d954064736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/Counter.sol",
+  "buildInfoId": "solc-0_8_28-5717a5aa3d9fdacd48f8a626f9c1b94b8de26d79"
+}

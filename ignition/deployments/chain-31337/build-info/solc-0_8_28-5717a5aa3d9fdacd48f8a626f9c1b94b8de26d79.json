@@ -1,0 +1,39 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-5717a5aa3d9fdacd48f8a626f9c1b94b8de26d79",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "userSourceNameMap": {
+    "contracts/Counter.sol": "project/contracts/Counter.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/Counter.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\ncontract VeriTrust {\n\n    mapping(bytes32 => bool) public certificates;\n\n    event CertificateAdded(bytes32 certificateHash);\n\n    function addCertificate(bytes32 _hash) public {\n        require(!certificates[_hash], \"Certificate already exists\");\n        certificates[_hash] = true;\n        emit CertificateAdded(_hash);\n    }\n\n    function verifyCertificate(bytes32 _hash) public view returns (bool) {\n        return certificates[_hash];\n    }\n}"
+      }
+    }
+  }
+}
