@@ -1,57 +1,111 @@
-# Sample Hardhat 3 Beta Project (`node:test` and `viem`)
+# 🔐 VeriTrust — Blockchain Certificate Verification System
 
-This project showcases a Hardhat 3 Beta project using the native Node.js test runner (`node:test`) and the `viem` library for Ethereum interactions.
+VeriTrust is a blockchain-based application that ensures the authenticity of certificates by storing their cryptographic hash on the blockchain and enabling instant verification.
 
-To learn more about the Hardhat 3 Beta, please visit the [Getting Started guide](https://hardhat.org/docs/getting-started#getting-started-with-hardhat-3). To share your feedback, join our [Hardhat 3 Beta](https://hardhat.org/hardhat3-beta-telegram-group) Telegram group or [open an issue](https://github.com/NomicFoundation/hardhat/issues/new) in our GitHub issue tracker.
+---
 
-## Project Overview
+## 🚀 Features
 
-This example project includes:
+* 📄 Upload certificate files
+* 🔐 Generate SHA-256 hash of certificate
+* ⛓️ Store certificate hash on blockchain
+* ✅ Verify certificate authenticity
+* ❌ Detect tampered or fake certificates
 
-- A simple Hardhat configuration file.
-- Foundry-compatible Solidity unit tests.
-- TypeScript integration tests using [`node:test`](nodejs.org/api/test.html), the new Node.js native test runner, and [`viem`](https://viem.sh/).
-- Examples demonstrating how to connect to different types of networks, including locally simulating OP mainnet.
+---
 
-## Usage
+## 🛠️ Tech Stack
 
-### Running Tests
+* **Blockchain:** Solidity, Hardhat
+* **Backend:** Node.js, Express.js
+* **Frontend:** HTML, CSS, JavaScript
+* **Libraries:** Ethers.js, Multer, Crypto
 
-To run all the tests in the project, execute the following command:
+---
 
-```shell
-npx hardhat test
+## ⚙️ How It Works
+
+```text
+Certificate File
+      ↓
+Generate SHA-256 Hash
+      ↓
+Store Hash on Blockchain
+      ↓
+Verify Hash → Valid / Fake
 ```
 
-You can also selectively run the Solidity or `node:test` tests:
+---
 
-```shell
-npx hardhat test solidity
-npx hardhat test nodejs
+## 📂 Project Structure
+
+```text
+veritrust/
+│── contracts/          # Smart contracts
+│── scripts/            # Deployment & testing scripts
+│── ignition/           # Deployment modules
+│── public/             # Frontend UI
+│── server.js           # Backend server
+│── package.json        # Dependencies
 ```
 
-### Make a deployment to Sepolia
+---
 
-This project includes an example Ignition module to deploy the contract. You can deploy this module to a locally simulated chain or to Sepolia.
+## ▶️ Run Locally
 
-To run the deployment to a local chain:
+### 1. Start Blockchain
 
-```shell
-npx hardhat ignition deploy ignition/modules/Counter.ts
+```bash
+npx hardhat node
 ```
 
-To run the deployment to Sepolia, you need an account with funds to send the transaction. The provided Hardhat configuration includes a Configuration Variable called `SEPOLIA_PRIVATE_KEY`, which you can use to set the private key of the account you want to use.
+### 2. Deploy Contract
 
-You can set the `SEPOLIA_PRIVATE_KEY` variable using the `hardhat-keystore` plugin or by setting it as an environment variable.
-
-To set the `SEPOLIA_PRIVATE_KEY` config variable using `hardhat-keystore`:
-
-```shell
-npx hardhat keystore set SEPOLIA_PRIVATE_KEY
+```bash
+npx hardhat ignition deploy ignition/modules/VeriTrust.ts --network localhost
 ```
 
-After setting the variable, you can run the deployment with the Sepolia network:
+### 3. Start Server
 
-```shell
-npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
+```bash
+node server.js
 ```
+
+### 4. Open in Browser
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 🧪 Usage
+
+1. Upload a certificate
+2. Click **Register** to store it on blockchain
+3. Click **Verify** to check authenticity
+
+---
+
+## 📌 Future Improvements
+
+* 🌐 Deploy on Ethereum testnet (Sepolia)
+* 📱 Improve UI with React
+* 🔗 QR code-based verification
+* 📦 IPFS storage for certificates
+
+---
+
+## 👩‍💻 Author
+
+Sneha Panwar
+B.Tech CSE
+
+---
+
+## ⭐ Project Status
+
+✔ Functional full-stack blockchain application
+✔ Ready for portfolio and internships
+
+---
